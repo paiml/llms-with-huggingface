@@ -23,7 +23,7 @@ Get up and running in under 2 minutes:
 
 ```bash
 # Clone and install
-git clone https://github.com/alfredodeza/hf-llms.git && cd hf-llms
+git clone https://github.com/paiml/llms-with-huggingface.git && cd llms-with-huggingface
 uv sync --all-extras
 
 # Start Ollama (in separate terminal)
@@ -231,8 +231,8 @@ Click the badge above - everything is pre-configured.
 curl -LsSf https://astral.sh/uv/install.sh | sh
 
 # Clone repository
-git clone https://github.com/alfredodeza/hf-llms.git
-cd hf-llms
+git clone https://github.com/paiml/llms-with-huggingface.git
+cd llms-with-huggingface
 
 # Install dependencies
 uv sync --all-extras
