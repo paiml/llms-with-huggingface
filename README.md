@@ -232,7 +232,7 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 
 # Clone repository
 git clone https://github.com/paiml/llms-with-huggingface.git
-cd hf-llms
+cd llms-with-huggingface
 
 # Install dependencies
 uv sync --all-extras
